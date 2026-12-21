@@ -8,7 +8,7 @@
 
   const S = window.KHIBZ_SETTINGS;
   const PRODUCTS = window.KHIBZ_PRODUCTS;
-  const COLLECTIONS = window.KHIBZ_COLLECTIONS;
+  const COLLECTIONS = window.KHIBZ_COLLECTIONS.filter((c) => PRODUCTS.some((p) => p.collections.includes(c.slug)));
   const CART_KEY = "khibz-cart-v1";
 
   /* ---------------- helpers ---------------- */

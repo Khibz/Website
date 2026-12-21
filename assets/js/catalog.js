@@ -52,7 +52,7 @@ window.KHIBZ_COLLECTIONS = [
     name: "Contemporary Kurtas",
     short: "Kurtas",
     intro: "Clean lines and considered necklines. The kurta, pared back for every day.",
-    img: "1604436607823-d721dfe2df46", fy: 0.38
+    img: "assets/images/products/gul-e-sindh-shirt-1.jpg"
   },
   {
     slug: "modern-shalwar-kameez",
@@ -66,28 +66,28 @@ window.KHIBZ_COLLECTIONS = [
     name: "Co-ord Sets",
     short: "Co-ords",
     intro: "Matching tops and trousers that move from errands to evening without a change.",
-    img: "1766994063823-ed214f883548", fy: 0.45
+    img: "assets/images/products/shatranj-print-co-ord-1.jpg"
   },
   {
     slug: "wide-leg-trousers",
     name: "Wide-Leg Trousers",
     short: "Trousers",
     intro: "Fluid, generous trousers that sit as easily under a kurta as on their own.",
-    img: "1733209484732-6b094322a89f", fy: 0.7
+    img: "assets/images/products/dhoop-chhaon-ombre-set-1.jpg"
   },
   {
     slug: "traditional-reimagined",
     name: "Traditional Silhouettes, Reimagined",
     short: "Reimagined",
     intro: "Anarkalis, kalidars and chikan work — familiar shapes, read through a modern eye.",
-    img: "1756483510820-4b9302a27556", fy: 0.35
+    img: "assets/images/products/jamuni-cape-gown-1.jpg"
   },
   {
     slug: "occasion-wear",
     name: "Occasion Wear",
     short: "Occasion",
     intro: "For mehndis, dinners and the evenings that ask for a little more.",
-    img: "1571908599407-cdb918ed83bf", fy: 0.45
+    img: "assets/images/products/sage-bloom-dress-1.jpg"
   }
 ];
 
