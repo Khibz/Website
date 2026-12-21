@@ -163,7 +163,7 @@
           </div>
           <div class="footer__bottom">
             <span>© ${new Date().getFullYear()} KHIBZ. All rights reserved.</span>
-            <span>Sample catalogue and photography for demonstration. Photos via Unsplash.</span>
+            <span>Some editorial photography via Unsplash.</span>
           </div>
         </div>
       </footer>`;

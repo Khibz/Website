@@ -2,8 +2,7 @@
    KHIBZ — STORE CATALOGUE
    --------------------------------------------------------------------------
    This is the ONLY file you need to edit to manage the shop.
-   Everything here is SAMPLE content: change names, prices, stock, sizes,
-   colours, descriptions and images to match your real inventory.
+   Change names, prices, stock, sizes, colours, descriptions and images here.
 
    IMAGES
    - `img` can be either:
@@ -39,7 +38,7 @@ window.KHIBZ_SETTINGS = {
   instagramUrl: "https://instagram.com/khibz",
 
   // Shows a small "sample product" note on product pages until real stock is added
-  showSampleNotice: true,
+  showSampleNotice: false,
 
   sizes: ["XS", "S", "M", "L", "XL"]
 };
@@ -97,202 +96,89 @@ window.KHIBZ_COLLECTIONS = [
 /* -------------------------------------------------------------------------- */
 window.KHIBZ_PRODUCTS = [
   {
-    id: "noor-embroidered-kurta",
-    name: "Noor Embroidered Kurta",
-    collections: ["contemporary-kurtas"],
-    price: 7950,
-    compareAt: 9350,
+    id: "sage-bloom-dress",
+    name: "Sage Bloom Dress",
+    collections: ["occasion-wear"],
+    price: 24500,
     isNew: true,
-    colors: [
-      { name: "Powder Blue", hex: "#A9CBD0" },
-      { name: "Ivory", hex: "#EFE7DA" }
-    ],
-    stock: { XS: 3, S: 6, M: 4, L: 2, XL: 0 },
+    colors: [{ name: "Sage & Olive", hex: "#A9BD8C" }],
+    stock: { XS: 1, S: 2, M: 2, L: 1, XL: 1 },
     images: [
-      { img: "1604436607823-d721dfe2df46", fy: 0.4 },
-      { img: "1604436607823-d721dfe2df46", fx: 0.52, fy: 0.55, z: 1.8 },
-      { img: "1604436607823-d721dfe2df46", fx: 0.6, fy: 0.42, z: 2.4 }
+      { img: "assets/images/products/sage-bloom-dress-1.jpg" },
+      { img: "assets/images/products/sage-bloom-dress-2.jpg" }
     ],
     description:
-      "A straight-cut kurta with a V-neckline and an all-over lattice of tonal embroidery. Three-quarter sleeves finish with a soft scalloped edge. Sample description — replace with the real fabric, fit and care details."
+      "A sculpted two-tone dress, split down the centre in olive and soft sage. The structured bodice has a sweetheart neckline edged with a hand-braided trim, and a matching tie defines the waist. Below, the skirt is gathered and draped into soft, voluminous folds that end in a bubble hem."
   },
   {
-    id: "shahi-paisley-kurta",
-    name: "Shahi Paisley Kurta",
-    collections: ["contemporary-kurtas"],
-    price: 6450,
+    id: "noor-e-shab-velvet-gown",
+    name: "Noor-e-Shab Velvet Gown",
+    collections: ["occasion-wear"],
+    price: 38000,
     isNew: true,
-    colors: [{ name: "Mulberry", hex: "#8E2A4E" }],
-    stock: { XS: 2, S: 4, M: 5, L: 3, XL: 2 },
+    colors: [{ name: "Midnight Black", hex: "#1A1A1C" }],
+    stock: { XS: 1, S: 1, M: 2, L: 1, XL: 0 },
     images: [
-      { img: "1763559046515-1b98e82bc6d4", fy: 0.45 },
-      { img: "1763559046515-1b98e82bc6d4", fx: 0.55, fy: 0.6, z: 1.9 },
-      { img: "1763559046515-1b98e82bc6d4", fx: 0.5, fy: 0.42, z: 2.6 }
+      { img: "assets/images/products/noor-e-shab-gown-2.jpg" },
+      { img: "assets/images/products/noor-e-shab-gown-1.jpg" }
     ],
     description:
-      "An easy, relaxed kurta in a large-scale paisley with a band collar and a short button placket. Sample description — replace with the real fabric, fit and care details."
+      "A statement gown in deep black velvet. A dramatic sculptural sweep rises from the waist over one shoulder like a fan, framing a fitted, strapped bodice. A gathered peplum flows into a full-length skirt for a silhouette made to be noticed."
   },
   {
-    id: "zarin-chikan-kurta",
-    name: "Zarin Chikan Kurta",
-    collections: ["contemporary-kurtas", "modern-shalwar-kameez", "traditional-reimagined"],
-    price: 8900,
-    colors: [{ name: "Wine", hex: "#5E1A2B" }],
-    stock: { XS: 0, S: 2, M: 3, L: 3, XL: 1 },
+    id: "jamuni-cape-gown",
+    name: "Jamuni Cape Gown",
+    collections: ["occasion-wear", "traditional-reimagined"],
+    price: 42000,
+    isNew: true,
+    colors: [{ name: "Royal Purple", hex: "#4B2C8C" }],
+    stock: { XS: 1, S: 2, M: 2, L: 1, XL: 1 },
     images: [
-      { img: "1708534419572-6e6614a53ca1", fy: 0.55 },
-      { img: "1708534246055-d7b149acb731", fy: 0.55 },
-      { img: "1708534419572-6e6614a53ca1", fx: 0.52, fy: 0.62, z: 2.2 }
+      { img: "assets/images/products/jamuni-cape-gown-1.jpg" }
     ],
     description:
-      "A sheer kurta with white thread-work tracing the neckline, sleeves and hem, worn over a slip. Sample description — replace with the real fabric, fit and care details."
+      "A flowing purple gown with a sheer bodice and full sleeves traced in lines of silver beadwork. A draped panel crosses the shoulder like a dupatta and falls into a long cape behind. A pleated waistband sits above a fluid skirt with a front slit that reveals a beaded underlayer."
   },
   {
-    id: "mehr-three-piece",
-    name: "Mehr Three-Piece Suit",
-    collections: ["modern-shalwar-kameez"],
+    id: "gul-e-sindh-shirt",
+    name: "Gul-e-Sindh Shirt",
+    collections: ["contemporary-kurtas"],
+    price: 6950,
+    isNew: true,
+    colors: [{ name: "White", hex: "#F6F4EF" }],
+    stock: { XS: 3, S: 4, M: 4, L: 3, XL: 2 },
+    images: [
+      { img: "assets/images/products/gul-e-sindh-shirt-1.jpg" },
+      { img: "assets/images/products/gul-e-sindh-shirt-2.jpg" }
+    ],
+    description:
+      "A crisp white shirt with full, gathered sleeves and buttoned cuffs. Looped red cord work runs the length of the front placket. On the back, a large appliqué flower in olive, plum and slate blue is outlined in raised red cord."
+  },
+  {
+    id: "shatranj-print-co-ord",
+    name: "Shatranj Print Co-ord",
+    collections: ["co-ord-sets"],
+    price: 14500,
+    colors: [{ name: "Black & Ivory", hex: "#1E1E1E" }],
+    stock: { XS: 2, S: 3, M: 3, L: 2, XL: 1 },
+    images: [
+      { img: "assets/images/products/shatranj-print-co-ord-1.jpg" }
+    ],
+    description:
+      "A two-piece set in a bold black and ivory geometric print. The cropped jacket has a wide shawl collar finished with a fine ruffled edge and a statement brooch. It's paired with high-waisted tapered trousers in the same print."
+  },
+  {
+    id: "dhoop-chhaon-ombre-set",
+    name: "Dhoop Chhaon Ombré Set",
+    collections: ["co-ord-sets", "wide-leg-trousers"],
     price: 12500,
-    compareAt: 14700,
-    isNew: true,
-    colors: [{ name: "Dove Grey", hex: "#9C9AA0" }],
+    colors: [{ name: "Ivory to Forest", hex: "#4E6A5C" }],
     stock: { XS: 2, S: 3, M: 3, L: 2, XL: 2 },
     images: [
-      { img: "1773439878338-c61b0fe9ed48", fy: 0.55 },
-      { img: "1773439878338-c61b0fe9ed48", fx: 0.52, fy: 0.5, z: 1.8 },
-      { img: "1773439878338-c61b0fe9ed48", fx: 0.6, fy: 0.7, z: 2.0 }
+      { img: "assets/images/products/dhoop-chhaon-ombre-set-1.jpg" }
     ],
     description:
-      "Kameez, straight trouser and dupatta. The kameez carries contrast black embroidery at the front panel and cuffs, matched to a sheer black dupatta. Sample description — replace with the real fabric, fit and care details."
-  },
-  {
-    id: "sahar-velvet-kalidar",
-    name: "Sahar Velvet Kalidar",
-    collections: ["traditional-reimagined", "occasion-wear"],
-    price: 18900,
-    colors: [{ name: "Midnight", hex: "#1E2F5C" }],
-    stock: { XS: 1, S: 2, M: 2, L: 1, XL: 0 },
-    images: [
-      { img: "1756483510820-4b9302a27556", fy: 0.4 },
-      { img: "1756483510820-4b9302a27556", fx: 0.5, fy: 0.42, z: 2.0 },
-      { img: "1756483510820-4b9302a27556", fx: 0.3, fy: 0.68, z: 2.4 }
-    ],
-    description:
-      "A long, flared kalidar with a fitted bodice. A floral yoke, cuffs and hem are worked in silver thread. Sample description — replace with the real fabric, fit and care details."
-  },
-  {
-    id: "gul-printed-co-ord",
-    name: "Gul Printed Co-ord",
-    collections: ["co-ord-sets"],
-    price: 8450,
-    isNew: true,
-    colors: [{ name: "Ink Floral", hex: "#25304A" }],
-    stock: { XS: 4, S: 5, M: 6, L: 4, XL: 3 },
-    images: [
-      { img: "1766994063823-ed214f883548", fy: 0.45 },
-      { img: "1766994063823-ed214f883548", fx: 0.55, fy: 0.42, z: 1.9 },
-      { img: "1766994063823-ed214f883548", fx: 0.55, fy: 0.75, z: 1.9 }
-    ],
-    description:
-      "A short, band-collar tunic and a matching straight trouser in a deep floral print. Sample description — replace with the real fabric, fit and care details."
-  },
-  {
-    id: "ikat-co-ord",
-    name: "Ikat Co-ord Set",
-    collections: ["co-ord-sets"],
-    price: 7950,
-    compareAt: 9950,
-    colors: [{ name: "Saffron Ikat", hex: "#D8613C" }],
-    stock: { XS: 2, S: 0, M: 3, L: 4, XL: 2 },
-    images: [
-      { img: "1769063382610-6be8acb7552f", fy: 0.5 },
-      { img: "1769063382610-6be8acb7552f", fx: 0.48, fy: 0.45, z: 1.9 },
-      { img: "1769063382610-6be8acb7552f", fx: 0.48, fy: 0.75, z: 2.1 }
-    ],
-    description:
-      "A relaxed shirt-tunic and wide trouser in a bold ikat-style print. Sample description — replace with the real fabric, fit and care details."
-  },
-  {
-    id: "saba-pleated-set",
-    name: "Saba Pleated Set",
-    collections: ["co-ord-sets", "wide-leg-trousers"],
-    price: 9750,
-    isNew: true,
-    colors: [
-      { name: "Blush", hex: "#EFC2B3" },
-      { name: "Sand", hex: "#D9C8B0" }
-    ],
-    stock: { XS: 3, S: 4, M: 4, L: 2, XL: 1 },
-    images: [
-      { img: "1733209484732-6b094322a89f", fy: 0.5 },
-      { img: "1733209484732-6b094322a89f", fx: 0.53, fy: 0.42, z: 2.0 },
-      { img: "1733209484732-6b094322a89f", fx: 0.5, fy: 0.78, z: 2.2 }
-    ],
-    description:
-      "A notch-neck kurta with embroidered sleeves, paired with a finely pleated wide-leg trouser. Sample description — replace with the real fabric, fit and care details."
-  },
-  {
-    id: "pleated-wide-leg-trouser",
-    name: "Pleated Wide-Leg Trouser",
-    collections: ["wide-leg-trousers"],
-    price: 4250,
-    colors: [
-      { name: "Blush", hex: "#EFC2B3" },
-      { name: "Ivory", hex: "#EFE7DA" },
-      { name: "Charcoal", hex: "#2E2A27" }
-    ],
-    stock: { XS: 5, S: 8, M: 8, L: 6, XL: 4 },
-    images: [
-      { img: "1733209484732-6b094322a89f", fx: 0.5, fy: 0.78, z: 2.2 },
-      { img: "1733209484732-6b094322a89f", fy: 0.6 }
-    ],
-    description:
-      "A high-rise, wide-leg trouser with narrow pressed pleats and a lace-trimmed hem. Sample description — replace with the real fabric, fit and care details."
-  },
-  {
-    id: "straight-printed-trouser",
-    name: "Printed Straight Trouser",
-    collections: ["wide-leg-trousers"],
-    price: 3850,
-    compareAt: 4500,
-    colors: [{ name: "Ink Floral", hex: "#25304A" }],
-    stock: { XS: 3, S: 5, M: 0, L: 4, XL: 3 },
-    images: [
-      { img: "1766994063823-ed214f883548", fx: 0.55, fy: 0.78, z: 2.0 },
-      { img: "1766994063823-ed214f883548", fy: 0.55 }
-    ],
-    description:
-      "An easy, straight-leg trouser in the Gul floral print. Wear it with the matching tunic or a plain kurta. Sample description — replace with the real fabric, fit and care details."
-  },
-  {
-    id: "noorjahan-anarkali",
-    name: "Noorjahan Anarkali",
-    collections: ["occasion-wear", "traditional-reimagined"],
-    price: 28500,
-    colors: [{ name: "Champagne", hex: "#D8C6A8" }],
-    stock: { XS: 1, S: 2, M: 1, L: 1, XL: 0 },
-    images: [
-      { img: "1571908599407-cdb918ed83bf", fy: 0.5 },
-      { img: "1571908599407-cdb918ed83bf", fx: 0.52, fy: 0.42, z: 2.0 },
-      { img: "1571908599407-cdb918ed83bf", fx: 0.5, fy: 0.78, z: 2.0 }
-    ],
-    description:
-      "A floor-length anarkali with an open front, lattice and floral embroidery, and a sheer embroidered dupatta. Sample description — replace with the real fabric, fit and care details."
-  },
-  {
-    id: "firoza-formal",
-    name: "Firoza Formal",
-    collections: ["occasion-wear"],
-    price: 34000,
-    compareAt: 38000,
-    colors: [{ name: "Peacock", hex: "#1F6F86" }],
-    stock: { XS: 0, S: 1, M: 2, L: 1, XL: 1 },
-    images: [
-      { img: "1747847470930-4b672079da40", fy: 0.45 },
-      { img: "1747847470930-4b672079da40", fx: 0.58, fy: 0.45, z: 1.9 },
-      { img: "1747847470930-4b672079da40", fx: 0.45, fy: 0.8, z: 2.0 }
-    ],
-    description:
-      "A heavily embellished formal with a fitted bodice, flared skirt and matching dupatta. Sample description — replace with the real fabric, fit and care details."
+      "A relaxed shirt and wide-leg trouser set, hand-dyed so the colour fades from ivory into deep forest green. The button-down shirt has full sleeves gathered into contrast ivory cuffs, and the trousers repeat the fade at the hem."
   }
 ];
 
