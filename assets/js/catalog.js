@@ -32,7 +32,7 @@ window.KHIBZ_SETTINGS = {
 
   // Contact placeholders — replace with real details
   whatsapp: "923000000000",    // international format, digits only
-  email: "hello@khibz.com",
+  email: "Umekhiba@gmail.com",
   phone: "+92 300 0000000",
   city: "Lahore, Pakistan",
   instagram: "khibz",          // handle without @
