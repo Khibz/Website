@@ -30,9 +30,9 @@ window.KHIBZ_SETTINGS = {
   freeDeliveryFrom: 10000,     // set to 0 to always charge delivery
 
   // Contact placeholders — replace with real details
-  whatsapp: "923000000000",    // international format, digits only
+  whatsapp: "923132954863",    // international format, digits only
   email: "Umekhiba@gmail.com",
-  phone: "+92 300 0000000",
+  phone: "0313 2954863",
   city: "Sukkur, Pakistan",
   instagram: "khibz",          // handle without @
   instagramUrl: "https://instagram.com/khibz",
