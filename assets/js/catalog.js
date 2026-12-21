@@ -33,7 +33,7 @@ window.KHIBZ_SETTINGS = {
   whatsapp: "923000000000",    // international format, digits only
   email: "Umekhiba@gmail.com",
   phone: "+92 300 0000000",
-  city: "Lahore, Pakistan",
+  city: "Sukkur, Pakistan",
   instagram: "khibz",          // handle without @
   instagramUrl: "https://instagram.com/khibz",
 
@@ -127,7 +127,7 @@ window.KHIBZ_PRODUCTS = [
   },
   {
     id: "jamuni-cape-gown",
-    name: "Jamuni Cape Gown",
+    name: "Purple Cape Gown",
     collections: ["occasion-wear", "traditional-reimagined"],
     price: 42000,
     isNew: true,
